@@ -56,6 +56,7 @@ class OwnerController {
 		this.owners = owners;
 	}
 
+	//Git practice 2
 	@InitBinder
 	public void setAllowedFields(WebDataBinder dataBinder) {
 		dataBinder.setDisallowedFields("id", "*.id");
